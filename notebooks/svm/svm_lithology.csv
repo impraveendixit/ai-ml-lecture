@@ -1,0 +1,16 @@
+Density,Gamma,MagSus,Resistivity,RockType
+2.68,62,145,1280,Granite
+2.71,58,155,1360,Granite
+2.73,57,162,1450,Granite
+2.69,60,150,1320,Granite
+2.67,63,142,1250,Granite
+3.01,30,870,210,Basalt
+3.04,27,910,180,Basalt
+2.99,32,845,230,Basalt
+3.02,29,890,195,Basalt
+3.05,26,930,170,Basalt
+2.24,115,28,700,Sandstone
+2.28,118,25,740,Sandstone
+2.3,111,34,690,Sandstone
+2.26,117,27,730,Sandstone
+2.25,119,24,760,Sandstone

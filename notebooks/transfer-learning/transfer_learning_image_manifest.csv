@@ -1,0 +1,7 @@
+Image,Class,Split
+granite_001.jpg,Granite,train
+granite_002.jpg,Granite,train
+basalt_001.jpg,Basalt,train
+basalt_002.jpg,Basalt,train
+sandstone_001.jpg,Sandstone,validation
+sandstone_002.jpg,Sandstone,test
